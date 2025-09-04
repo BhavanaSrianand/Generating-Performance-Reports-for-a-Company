@@ -4,6 +4,13 @@ This project evaluates the annual performance of "Kevin Cookies" company in the 
 # Dataset: Kevin Set (Fueler)
 
 
+
+<img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/38ccb392-1f29-461d-a438-7d41ded4dcf2" />
+
+
+
+
+
 In this project, we replicate certain analytics techniques followed by Muhammad Haykal Adriansyah while he was evaluating this data set first.
 We have the data of 525 customers from 5 countries, India, United Kingdom, United States, Malaysia, and Philippines.
 
