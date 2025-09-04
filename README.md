@@ -57,6 +57,7 @@ Create a pivot table for the monthly profits and visualise the same using line g
 
 
 
+
  <img width="427" height="238" alt="image" src="https://github.com/user-attachments/assets/7113e20f-84b7-4d59-af9b-7dd8fc9aa3a3" />
 
 
@@ -67,6 +68,8 @@ In this pivot table we want to understand the profit made by each country for di
 
  
 <img width="660" height="106" alt="image" src="https://github.com/user-attachments/assets/77b2a0c4-190b-4031-8a42-4b3a99064eac" />
+
+
 
 
 
@@ -98,7 +101,8 @@ To access trends at different timescales, we insert a timeline
 # Compiled Dashboard
 
 
-<img width="1327" height="530" alt="Screenshot 2025-09-04 at 1 24 19 PM" src="https://github.com/user-attachments/assets/2dbaf331-4cf7-48e4-ad08-3fd02e179ab8" />
+<img width="841" height="406" alt="Screenshot 2025-09-04 at 3 06 16 PM" src="https://github.com/user-attachments/assets/493f2047-81c6-4e32-9636-b6f2d3dc9ee2" />
+
 
 
 
